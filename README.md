@@ -63,8 +63,8 @@ fraud-detection-autoencoder/
    ```
    *(Or using standard `pip`: `pip install -r requirements.txt`)*
 
-2. **Place the dataset:**
-   Ensure `creditcard.csv` is located at `dataset/creditcard.csv`.
+2. 📥 **Download the dataset (not included in repo):**
+   `dataset/creditcard.csv` (~150 MB) is excluded via `.gitignore` due to GitHub's 100 MB file size limit. Download it from the [Kaggle Credit Card Fraud Detection dataset](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) and place it at `dataset/creditcard.csv`.
 
 3. **Train and evaluate the model:**
    ```powershell
