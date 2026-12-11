@@ -1,0 +1,10 @@
+{
+  "total_transactions": 56746,
+  "flagged_transactions": 319,
+  "detected_fraud": 54,
+  "actual_fraud": 95,
+  "precision": 0.16927899686520376,
+  "recall": 0.5684210526315789,
+  "f1_score": 0.2608695652173913,
+  "threshold": 5.56594457596168
+}
